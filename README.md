@@ -11,6 +11,7 @@
 |  |
 | ------- |
 | [1791-richest-customer-wealth](https://github.com/Suj018300/LeetCode/tree/master/1791-richest-customer-wealth) |
+| [2231-find-first-palindromic-string-in-the-array](https://github.com/Suj018300/LeetCode/tree/master/2231-find-first-palindromic-string-in-the-array) |
 ## Matrix
 |  |
 | ------- |
@@ -19,4 +20,12 @@
 |  |
 | ------- |
 | [1610-xor-operation-in-an-array](https://github.com/Suj018300/LeetCode/tree/master/1610-xor-operation-in-an-array) |
+## Two Pointers
+|  |
+| ------- |
+| [2231-find-first-palindromic-string-in-the-array](https://github.com/Suj018300/LeetCode/tree/master/2231-find-first-palindromic-string-in-the-array) |
+## String
+|  |
+| ------- |
+| [2231-find-first-palindromic-string-in-the-array](https://github.com/Suj018300/LeetCode/tree/master/2231-find-first-palindromic-string-in-the-array) |
 <!---LeetCode Topics End-->
