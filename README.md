@@ -28,5 +28,14 @@
 ## String
 |  |
 | ------- |
+| [0242-valid-anagram](https://github.com/Suj018300/LeetCode/tree/master/0242-valid-anagram) |
 | [2231-find-first-palindromic-string-in-the-array](https://github.com/Suj018300/LeetCode/tree/master/2231-find-first-palindromic-string-in-the-array) |
+## Hash Table
+|  |
+| ------- |
+| [0242-valid-anagram](https://github.com/Suj018300/LeetCode/tree/master/0242-valid-anagram) |
+## Sorting
+|  |
+| ------- |
+| [0242-valid-anagram](https://github.com/Suj018300/LeetCode/tree/master/0242-valid-anagram) |
 <!---LeetCode Topics End-->
