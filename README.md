@@ -11,6 +11,7 @@
 ## Array
 |  |
 | ------- |
+| [0219-contains-duplicate-ii](https://github.com/Suj018300/LeetCode/tree/master/0219-contains-duplicate-ii) |
 | [1791-richest-customer-wealth](https://github.com/Suj018300/LeetCode/tree/master/1791-richest-customer-wealth) |
 | [2231-find-first-palindromic-string-in-the-array](https://github.com/Suj018300/LeetCode/tree/master/2231-find-first-palindromic-string-in-the-array) |
 ## Matrix
@@ -33,9 +34,14 @@
 ## Hash Table
 |  |
 | ------- |
+| [0219-contains-duplicate-ii](https://github.com/Suj018300/LeetCode/tree/master/0219-contains-duplicate-ii) |
 | [0242-valid-anagram](https://github.com/Suj018300/LeetCode/tree/master/0242-valid-anagram) |
 ## Sorting
 |  |
 | ------- |
 | [0242-valid-anagram](https://github.com/Suj018300/LeetCode/tree/master/0242-valid-anagram) |
+## Sliding Window
+|  |
+| ------- |
+| [0219-contains-duplicate-ii](https://github.com/Suj018300/LeetCode/tree/master/0219-contains-duplicate-ii) |
 <!---LeetCode Topics End-->
