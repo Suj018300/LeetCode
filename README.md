@@ -12,6 +12,7 @@
 |  |
 | ------- |
 | [0219-contains-duplicate-ii](https://github.com/Suj018300/LeetCode/tree/master/0219-contains-duplicate-ii) |
+| [0414-third-maximum-number](https://github.com/Suj018300/LeetCode/tree/master/0414-third-maximum-number) |
 | [1791-richest-customer-wealth](https://github.com/Suj018300/LeetCode/tree/master/1791-richest-customer-wealth) |
 | [2231-find-first-palindromic-string-in-the-array](https://github.com/Suj018300/LeetCode/tree/master/2231-find-first-palindromic-string-in-the-array) |
 ## Matrix
@@ -40,6 +41,7 @@
 |  |
 | ------- |
 | [0242-valid-anagram](https://github.com/Suj018300/LeetCode/tree/master/0242-valid-anagram) |
+| [0414-third-maximum-number](https://github.com/Suj018300/LeetCode/tree/master/0414-third-maximum-number) |
 ## Sliding Window
 |  |
 | ------- |
