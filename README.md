@@ -8,6 +8,7 @@
 | [2608-count-the-digits-that-divide-a-number](https://github.com/Suj018300/LeetCode/tree/master/2608-count-the-digits-that-divide-a-number) |
 | [2752-sum-multiples](https://github.com/Suj018300/LeetCode/tree/master/2752-sum-multiples) |
 | [2812-find-the-maximum-achievable-number](https://github.com/Suj018300/LeetCode/tree/master/2812-find-the-maximum-achievable-number) |
+| [3515-find-if-digit-game-can-be-won](https://github.com/Suj018300/LeetCode/tree/master/3515-find-if-digit-game-can-be-won) |
 ## Array
 |  |
 | ------- |
@@ -18,6 +19,7 @@
 | [1791-richest-customer-wealth](https://github.com/Suj018300/LeetCode/tree/master/1791-richest-customer-wealth) |
 | [2231-find-first-palindromic-string-in-the-array](https://github.com/Suj018300/LeetCode/tree/master/2231-find-first-palindromic-string-in-the-array) |
 | [2876-number-of-employees-who-met-the-target](https://github.com/Suj018300/LeetCode/tree/master/2876-number-of-employees-who-met-the-target) |
+| [3515-find-if-digit-game-can-be-won](https://github.com/Suj018300/LeetCode/tree/master/3515-find-if-digit-game-can-be-won) |
 ## Matrix
 |  |
 | ------- |
