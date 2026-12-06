@@ -17,6 +17,7 @@
 | [0455-assign-cookies](https://github.com/Suj018300/LeetCode/tree/master/0455-assign-cookies) |
 | [1791-richest-customer-wealth](https://github.com/Suj018300/LeetCode/tree/master/1791-richest-customer-wealth) |
 | [2231-find-first-palindromic-string-in-the-array](https://github.com/Suj018300/LeetCode/tree/master/2231-find-first-palindromic-string-in-the-array) |
+| [2876-number-of-employees-who-met-the-target](https://github.com/Suj018300/LeetCode/tree/master/2876-number-of-employees-who-met-the-target) |
 ## Matrix
 |  |
 | ------- |
