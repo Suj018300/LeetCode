@@ -12,6 +12,7 @@
 ## Array
 |  |
 | ------- |
+| [0035-search-insert-position](https://github.com/Suj018300/LeetCode/tree/master/0035-search-insert-position) |
 | [0219-contains-duplicate-ii](https://github.com/Suj018300/LeetCode/tree/master/0219-contains-duplicate-ii) |
 | [0349-intersection-of-two-arrays](https://github.com/Suj018300/LeetCode/tree/master/0349-intersection-of-two-arrays) |
 | [0414-third-maximum-number](https://github.com/Suj018300/LeetCode/tree/master/0414-third-maximum-number) |
@@ -63,6 +64,7 @@
 ## Binary Search
 |  |
 | ------- |
+| [0035-search-insert-position](https://github.com/Suj018300/LeetCode/tree/master/0035-search-insert-position) |
 | [0349-intersection-of-two-arrays](https://github.com/Suj018300/LeetCode/tree/master/0349-intersection-of-two-arrays) |
 ## Greedy
 |  |
