@@ -27,6 +27,7 @@
 ## Bit Manipulation
 |  |
 | ------- |
+| [0389-find-the-difference](https://github.com/Suj018300/LeetCode/tree/master/0389-find-the-difference) |
 | [1610-xor-operation-in-an-array](https://github.com/Suj018300/LeetCode/tree/master/1610-xor-operation-in-an-array) |
 ## Two Pointers
 |  |
@@ -38,6 +39,7 @@
 |  |
 | ------- |
 | [0242-valid-anagram](https://github.com/Suj018300/LeetCode/tree/master/0242-valid-anagram) |
+| [0389-find-the-difference](https://github.com/Suj018300/LeetCode/tree/master/0389-find-the-difference) |
 | [2231-find-first-palindromic-string-in-the-array](https://github.com/Suj018300/LeetCode/tree/master/2231-find-first-palindromic-string-in-the-array) |
 ## Hash Table
 |  |
@@ -45,11 +47,13 @@
 | [0219-contains-duplicate-ii](https://github.com/Suj018300/LeetCode/tree/master/0219-contains-duplicate-ii) |
 | [0242-valid-anagram](https://github.com/Suj018300/LeetCode/tree/master/0242-valid-anagram) |
 | [0349-intersection-of-two-arrays](https://github.com/Suj018300/LeetCode/tree/master/0349-intersection-of-two-arrays) |
+| [0389-find-the-difference](https://github.com/Suj018300/LeetCode/tree/master/0389-find-the-difference) |
 ## Sorting
 |  |
 | ------- |
 | [0242-valid-anagram](https://github.com/Suj018300/LeetCode/tree/master/0242-valid-anagram) |
 | [0349-intersection-of-two-arrays](https://github.com/Suj018300/LeetCode/tree/master/0349-intersection-of-two-arrays) |
+| [0389-find-the-difference](https://github.com/Suj018300/LeetCode/tree/master/0389-find-the-difference) |
 | [0414-third-maximum-number](https://github.com/Suj018300/LeetCode/tree/master/0414-third-maximum-number) |
 | [0455-assign-cookies](https://github.com/Suj018300/LeetCode/tree/master/0455-assign-cookies) |
 ## Sliding Window
